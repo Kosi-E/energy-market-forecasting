@@ -28,8 +28,29 @@ The focus is on building an end-to-end, reproducible data pipeline and applying 
   - `prices_daily`
   - `demand_daily`
 
-### 3. Exploratory SQL Analysis (current stage)
+### 3. Exploratory SQL Analysis 
 - Verified data integrity (row counts, date ranges)
 - Identified negative electricity price days
 - Analysed price volatility and seasonality
 - Joined price and demand for multivariate analysis
+
+
+## Exploratory Data Analysis
+
+### Daily Electricity Price (DE_LU)
+
+This plot shows daily average day-ahead electricity prices for the Germany–Luxembourg market.
+Prices exhibit high volatility and occasional negative values, highlighting the non-trivial
+nature of energy price forecasting.
+
+![Daily Electricity Price](figures/Daily_Electricity_Price_DE_LU.png)
+
+---
+
+### Average Electricity Price by Month
+
+Monthly averages reveal clear seasonality, with higher prices in winter months and lower
+prices in spring and summer. This motivates the inclusion of calendar-based features
+(e.g. month, season indicators) in later modelling stages.
+
+![Monthly Average Price](figures/Average_Electricity_Price_by_Month_DE_LU.png)
